@@ -18,6 +18,7 @@ A curated list of anything remotely related to mental health, sorted by alphabet
 
 ## Apps
 
+- [Bilateral](https://astraedus.dev/bilateral/) - Free, open-source EMDR bilateral stimulation tool with visual, audio, and haptic modes. No account, no tracking, no paywall.
 - [Calm](https://www.calm.com/) - Web & Mobile app that provides guided meditations, sleep stories, breathing programs, and relaxing    music to people experiencing stress and anxiety.
 - [GG OCD](https://ggapps.net/2018/04/11/ggoc-ocd-training-app/) - Improves OCD symptoms by increasing the user's awareness of negative thoughts through short games.
 - [Headspace](https://www.headspace.com/) - Meditation in small bits and pieces.
